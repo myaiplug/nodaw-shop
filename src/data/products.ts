@@ -4,136 +4,168 @@ export type Product = {
   tagline: string;
   price: string;
   originalPrice?: string;
-  category: "software" | "utility" | "toolkit";
-  platform: "shopify";
+  category: "listening" | "recording" | "lifestyle";
+  platform: "dropship";
   href: string;
   badge?: string;
   features: string[];
-  accent: "cyan" | "magenta" | "gold" | "emerald";
+  accent: "cyan" | "magenta" | "gold" | "emerald" | "violet";
+  description: string;
 };
 
 export const products: Product[] = [
   {
-    id: "liminal-stemsplit",
-    name: "Liminal™ AI Stem Splitter",
-    tagline:
-      "Local vocal and instrument separation on Windows. Your source files never leave the machine.",
-    price: "$29",
-    originalPrice: "$49",
-    category: "software",
-    platform: "shopify",
-    href: "https://czs0pi-se.myshopify.com/products/liminal-ai-stem-splitter",
+    id: "aether-anc",
+    name: "Aether ANC Over-Ear",
+    tagline: "Studio-grade silence. Reference detail. All-day comfort.",
+    price: "$189",
+    originalPrice: "$249",
+    category: "listening",
+    platform: "dropship",
+    href: "#aether-anc",
+    badge: "FLAGSHIP",
+    features: [
+      "Hybrid active noise cancellation",
+      "40mm drivers, wide frequency response",
+      "30-hour battery with fast charge",
+      "Memory foam + protein leather cups",
+      "Bluetooth 5.3 + multipoint",
+    ],
+    accent: "cyan",
+    description:
+      "Built for long sessions. Deep isolation when you need focus, transparent mode when you need the room. Tuned for modern production and critical listening.",
+  },
+  {
+    id: "pulse-tws",
+    name: "Pulse TWS Pro",
+    tagline: "True wireless. True isolation. Zero compromise.",
+    price: "$129",
+    originalPrice: "$159",
+    category: "listening",
+    platform: "dropship",
+    href: "#pulse-tws",
     badge: "BESTSELLER",
     features: [
-      "Local processing only",
-      "Free 2-STEM entry point",
-      "PRO expanded stem workflow",
-      "No DAW required",
-      "One-time purchase",
-    ],
-    accent: "cyan",
-  },
-  {
-    id: "coproducer-pro",
-    name: "NoDAW CoProducer PRO",
-    tagline:
-      "Audio analysis, auto repair and release QC. Know what is wrong before you deliver.",
-    price: "$29",
-    category: "software",
-    platform: "shopify",
-    href: "https://czs0pi-se.myshopify.com/products/nodaw-coproducer-audio-quality-analyzer-repair-tool",
-    badge: "PRO",
-    features: [
-      "LUFS, true peak, spectral balance",
-      "Auto Repair + bleed/artifact scan",
-      "Reference matching",
-      "Batch QC + HTML reports",
-      "One-time Windows license",
+      "Active noise cancellation + transparency",
+      "IPX5 water and sweat resistance",
+      "32-hour total battery with case",
+      "Low-latency gaming mode",
+      "Wireless charging case",
     ],
     accent: "magenta",
+    description:
+      "Daily drivers for producers who move between the studio, the street, and the session. Clear, controlled, and built to disappear.",
   },
   {
-    id: "ai-toolkit",
-    name: "NoDAW AI Creator Toolkit 3.0",
-    tagline:
-      "113+ categorized AI and creator tools plus local Windows automation workflows.",
-    price: "$9",
-    category: "toolkit",
-    platform: "shopify",
-    href: "https://czs0pi-se.myshopify.com/products/ai-creator-toolkit-3-0-113-ai-tools-160-local-automations",
-    badge: "LAUNCH",
+    id: "resonance-speaker",
+    name: "Resonance Portable",
+    tagline: "Reference tone in a compact, travel-ready form.",
+    price: "$149",
+    category: "listening",
+    platform: "dropship",
+    href: "#resonance-speaker",
+    badge: "LIMITED",
     features: [
-      "125 searchable tools directory",
-      "41 local Windows automations",
-      "FFmpeg media workflows",
-      "One-click setup",
-      "Founder pricing",
+      "360° stereo with passive radiators",
+      "24-hour playtime",
+      "IP67 dust and water protection",
+      "USB-C + aux input",
+      "PartyLink multi-speaker pairing",
     ],
     accent: "gold",
+    description:
+      "A portable speaker that does not sound like a compromise. Clean midrange, controlled low end, and enough volume for rooms without distortion.",
   },
   {
-    id: "retune-432",
-    name: "reTUNE[432]",
-    tagline:
-      "Exact 440 → 432 Hz conversion. Full-length processing + offline batch tools.",
-    price: "$4",
-    category: "utility",
-    platform: "shopify",
-    href: "https://czs0pi-se.myshopify.com/products/retune432-440-to-432-hz-audio-retuning-system",
+    id: "forge-mic",
+    name: "Forge USB Condenser",
+    tagline: "Broadcast clarity. Zero interface required.",
+    price: "$99",
+    originalPrice: "$129",
+    category: "recording",
+    platform: "dropship",
+    href: "#forge-mic",
+    badge: "PRO",
     features: [
-      "Web + Windows offline batch",
-      "432 / 435 / 436 / 438 / custom",
-      "24-bit clean WAV output",
-      "Optional LUFS-aware export",
-      "One-time unlock",
+      "Cardioid condenser capsule",
+      "24-bit / 96 kHz USB-C",
+      "Zero-latency monitoring",
+      "Mute, gain, and headphone volume controls",
+      "Shock mount and pop filter included",
     ],
     accent: "emerald",
+    description:
+      "Plug in and record. Designed for vocals, podcasts, and content that needs to sound finished on the first take.",
   },
   {
-    id: "halfscrew",
-    name: "HalfScrew Unlimited",
-    tagline:
-      "Full-length screwed WAV export. Local in the browser. No demo cut.",
-    price: "$4",
-    category: "utility",
-    platform: "shopify",
-    href: "https://czs0pi-se.myshopify.com/products/halfscrew-unlimited",
+    id: "horizon-open",
+    name: "Horizon Open-Ear",
+    tagline: "Stay aware. Stay immersed. Stay moving.",
+    price: "$119",
+    category: "listening",
+    platform: "dropship",
+    href: "#horizon-open",
+    badge: "TRENDING",
     features: [
-      "Unlimited full-length export",
-      "Browser-local processing",
-      "No subscription",
-      "One-time unlock",
+      "Open-ear / bone conduction design",
+      "Situational awareness for outdoor use",
+      "IP68 waterproof rating",
+      "8-hour continuous playback",
+      "Magnetic charging + dual mic ENC",
     ],
-    accent: "magenta",
+    accent: "violet",
+    description:
+      "For runs, sessions outside the studio, and any moment you need audio without sealing off the world.",
   },
   {
-    id: "screwai-drop",
-    name: "ScrewAI™ Drop Processor",
-    tagline:
-      "Drag-and-render slowdown tool. Windows BAT workflow for instant chopped & screwed results.",
-    price: "$5",
-    category: "utility",
-    platform: "shopify",
-    href: "https://czs0pi-se.myshopify.com/products/screwai%E2%84%A2-drop-processor-bat-drag-audio-and-render",
+    id: "chromatic-stand",
+    name: "Chromatic Leather Stand",
+    tagline: "A place for the tools that matter.",
+    price: "$79",
+    category: "lifestyle",
+    platform: "dropship",
+    href: "#chromatic-stand",
     features: [
-      "Drag audio → render",
-      "Windows BAT workflow",
-      "Local processing",
-      "One-time purchase",
+      "Full-grain leather + solid aluminum",
+      "Holds over-ear headphones + cables",
+      "Non-slip weighted base",
+      "Hand-finished edges",
+      "Fits most studio and consumer cans",
+    ],
+    accent: "gold",
+    description:
+      "Desk sculpture that also solves the daily mess. Premium materials, precise proportions, made to live next to your monitors.",
+  },
+  {
+    id: "studio-deskpad",
+    name: "Studio Isolation Desk Pad",
+    tagline: "Surface control for serious work.",
+    price: "$59",
+    category: "lifestyle",
+    platform: "dropship",
+    href: "#studio-deskpad",
+    features: [
+      "Extended size for keyboard + mouse + controller",
+      "Stitched edges, anti-fray construction",
+      "Low-friction tracking surface",
+      "Non-slip rubber base",
+      "Cable management loops integrated",
     ],
     accent: "cyan",
+    description:
+      "A clean, stable work surface that keeps controllers, keyboards, and cables where they belong during long sessions.",
   },
 ];
 
 export const platforms = [
   {
     name: "Shopify Store",
-    description: "All digital tools + instant delivery",
+    description: "Full catalog + instant fulfillment",
     href: "https://czs0pi-se.myshopify.com",
   },
   {
     name: "NoDAW Labs",
-    description: "Creator hub and product home",
+    description: "Software tools and creator hub",
     href: "https://www.nodawlabs.com",
   },
   {
